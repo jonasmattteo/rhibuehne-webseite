@@ -24,7 +24,7 @@ Kennen Sie holotropes Atmen, Kundalini Yoga, Channeling? Waren Sie schon mal Tei
 
 Aber keine Angst, Sie werden nicht auf die Bühne gezerrt, sondern dürfen genüsslich zuschauen, wie andere durch den esoterischen Sumpf gezogen werden und wie sich die beiden Gurus, die ein Paar sind und ein Kind haben, bei ganz weltlichen Problemchen in die Haare geraten.
 
-**Die Aufführungen finden an folgenden Daten statt:**
+## Aufführungsdaten Saison 2019
 
 | Freitag | 08 März 2019 | 20:00 Uhr | Première |
 | --- | --- | --- | --- |

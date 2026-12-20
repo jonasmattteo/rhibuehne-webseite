@@ -49,7 +49,7 @@ Zum Glück sitzen im Himmel zwei liebenswerte Schutzengel, Fortuna und Frieda, w
 | Dani Danuser, missgelauntes Gothik-Girl | Silja Altenburger |
 | Robert Ralston, ein seltsamer Pastor | Alfons Müller |
 
-## Der Vorverkauf startet am 16. Februar um 18:00 Uhr!
+## Aufführungsdaten Saison 2026
 
 | Freitag | 06\. März | Première | 20.00 Uhr |
 | --- | --- | --- | --- |

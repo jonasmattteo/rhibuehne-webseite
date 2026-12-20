@@ -48,8 +48,6 @@ Das Chaos ist perfekt, als ein Container mit einem seltsamen Inhalt und ein Gesc
 | Dimitri Mischko, Kunde, reicher Geschäftsmann | Fabio Flütsch |
 | Tamara Mischkova, seine Frau | Sabrina Lachmuth |
 
-## Die Reservation startet am Montag 17. Februar um 18:00 Uhr
-
 ## Aufführungsdaten Saison 2025
 
 | Freitag | 7\. März | Première | 20.00 Uhr |
