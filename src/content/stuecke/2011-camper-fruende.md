@@ -1,24 +1,24 @@
 ---
 titel: Camper-Fründe
 jahr: 2011
-bild: ../../assets/uploads/2019/06/2011-Camper-Frunde_2.jpg
+bild: ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_2.jpg
 galerie:
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_3.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_4.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_5.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_6.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_7.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_8.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_9.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_10.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_11.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_12.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_13.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_14.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_15.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_16.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_17.jpg
-  - ../../assets/uploads/2019/06/2011-Camper-Frunde_1.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_3.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_4.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_5.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_6.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_7.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_8.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_9.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_10.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_11.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_12.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_13.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_14.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_15.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_16.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_17.jpg
+  - ../../assets/uploads/stuecke/2011-camper-fruende/2011-Camper-Frunde_1.jpg
 ---
 
 ## Camper-Fründe (2011)
@@ -29,7 +29,7 @@ Die Geschichte spielt auf einem idyllischen Campingplatz im Tessin. Dort geniess
 
 Ausschnitt ansehen auf YouTube:
 
-![](../../assets/uploads/2019/06/you-tube-3383601_640.png)
+[▶ Video auf YouTube ansehen](https://youtu.be/NcFLY3DDorc)
 
 ## Darsteller:
 

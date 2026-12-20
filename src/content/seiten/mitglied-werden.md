@@ -13,4 +13,4 @@ Aber auch hinter der Bühne ist das Laientheater ein interessantes Hobby. Als B�
 
 Neugierig geworden? Nehmen Sie mit unserem Präsidenten [Kontakt](mailto:patrik.schibli@rhibuehne.ch) auf!
 
-![](../../assets/uploads/2019/06/Puzzle.jpg)
+![](../../assets/uploads/seiten/mitglied-werden/Puzzle.jpg)

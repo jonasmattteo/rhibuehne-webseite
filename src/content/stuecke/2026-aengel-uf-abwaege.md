@@ -1,32 +1,32 @@
 ---
 titel: Ängel uf Abwäge
 jahr: 2026
-bild: ../../assets/uploads/2023/04/Aengel_uf_Abwaege_101.jpg
+bild: ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_101.jpg
 galerie:
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_100.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_102.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_103.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_104.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_106.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_107.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_108.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_109.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_110.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_111.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_112.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_114.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_115.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_116.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_117.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_118.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_113.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_119.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_120.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_121.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_122.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_123.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_124.jpg
-  - ../../assets/uploads/2023/04/Aengel_uf_Abwaege_125.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_100.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_102.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_103.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_104.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_106.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_107.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_108.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_109.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_110.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_111.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_112.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_114.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_115.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_116.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_117.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_118.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_113.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_119.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_120.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_121.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_122.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_123.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_124.jpg
+  - ../../assets/uploads/stuecke/2026-aengel-uf-abwaege/Aengel_uf_Abwaege_125.jpg
 ---
 
 ## Himmlische Komödie in drei Akten von Claudia Gysel

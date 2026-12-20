@@ -25,9 +25,12 @@ display_url: https://rhibuehne.ch
 logo_url: logo.png
 locale: de
 
-# Alle Bilder landen in src/assets/uploads und werden von Astro beim Build
-# automatisch optimiert. Astro braucht relative Pfade (../../assets/uploads/…),
-# daher ist der Ordner zusätzlich pro Sammlung relativ angegeben.
+# Alle Bilder liegen in src/assets/uploads und werden von Astro beim Build
+# automatisch optimiert. Ablage:
+#   stuecke/<datei-des-stücks>/   anlaesse/<datei-des-anlasses>/   seiten/<seite>/
+#   startseite/   vorstand/   sponsoren/
+# Astro braucht relative Pfade (../../assets/uploads/…), daher ist der Ordner
+# zusätzlich pro Sammlung bzw. pro Feld relativ angegeben.
 media_folder: src/assets/uploads
 public_folder: /src/assets/uploads
 
@@ -43,8 +46,8 @@ collections:
     label_singular: Theaterstück
     description: Alle Stücke – das neueste erscheint automatisch auf der Startseite und im Archiv.
     folder: src/content/stuecke
-    media_folder: ../../assets/uploads
-    public_folder: ../../assets/uploads
+    media_folder: ../../assets/uploads/stuecke/{{filename}}
+    public_folder: ../../assets/uploads/stuecke/{{filename}}
     extension: md
     format: frontmatter
     create: true
@@ -74,8 +77,8 @@ collections:
     label: Vereinsanlässe
     label_singular: Vereinsanlass
     folder: src/content/anlaesse
-    media_folder: ../../assets/uploads
-    public_folder: ../../assets/uploads
+    media_folder: ../../assets/uploads/anlaesse/{{filename}}
+    public_folder: ../../assets/uploads/anlaesse/{{filename}}
     extension: md
     format: frontmatter
     create: true
@@ -101,8 +104,8 @@ collections:
     label_singular: Seite
     description: Feste Seiten der Webseite (Tickets, Über uns, Kontakt …).
     folder: src/content/seiten
-    media_folder: ../../assets/uploads
-    public_folder: ../../assets/uploads
+    media_folder: ../../assets/uploads/seiten/{{filename}}
+    public_folder: ../../assets/uploads/seiten/{{filename}}
     extension: md
     format: frontmatter
     create: false
@@ -164,7 +167,7 @@ collections:
             widget: object
             collapsed: true
             fields:
-              - { label: Bild, name: bild, widget: image, hint: Querformat, mindestens 2000 px breit. Wird auch als Standbild für das Video verwendet. }
+              - { label: Bild, name: bild, widget: image, media_folder: ../../assets/uploads/startseite, public_folder: ../../assets/uploads/startseite, hint: Querformat, mindestens 2000 px breit. Wird auch als Standbild für das Video verwendet. }
               - label: Video (optional)
                 name: video
                 widget: file
@@ -191,7 +194,7 @@ collections:
               - { label: Untertitel, name: untertitel, widget: string, required: false, hint: 'z. B. „Komödie in 3 Akten von …“' }
               - { label: Regie, name: regie, widget: text, required: false, hint: Eine Zeile pro Person. }
               - { label: Beschreibung, name: text, widget: text, hint: Absätze mit einer Leerzeile trennen. }
-              - { label: Bild, name: bild, widget: image, required: false }
+              - { label: Bild, name: bild, widget: image, media_folder: ../../assets/uploads/startseite, public_folder: ../../assets/uploads/startseite, required: false }
               - label: Aufführungen
                 name: auffuehrungen
                 widget: list
@@ -223,7 +226,7 @@ collections:
                 summary: '{{fields.datum}} – {{fields.text}}'
                 hint: In Farbe hochladen – die Startseite zeigt sie automatisch schwarzweiss. Nach der Saison dieselben Bilder einfach in die Galerie des Stücks übernehmen.
                 fields:
-                  - { label: Bild, name: bild, widget: image }
+                  - { label: Bild, name: bild, widget: image, media_folder: ../../assets/uploads/startseite, public_folder: ../../assets/uploads/startseite }
                   - { label: Bildunterschrift, name: text, widget: string, required: false }
                   - { label: Datum, name: datum, widget: datetime, time_format: false, date_format: DD.MM.YYYY, format: YYYY-MM-DD, required: false }
           - label: Hinweise / Aktuelles
@@ -234,7 +237,7 @@ collections:
             fields:
               - { label: Titel, name: titel, widget: string }
               - { label: Text, name: text, widget: text, required: false }
-              - { label: Bild / Plakat, name: bild, widget: image, required: false }
+              - { label: Bild / Plakat, name: bild, widget: image, media_folder: ../../assets/uploads/startseite, public_folder: ../../assets/uploads/startseite, required: false }
               - { label: Link (optional, z. B. /tickets), name: link, widget: string, required: false }
           - { label: Anzahl Stücke auf der Startseite, name: anzahlStuecke, widget: number, value_type: int, default: 5, min: 0, max: 12 }
 
@@ -251,7 +254,7 @@ collections:
               - { label: Funktion, name: funktion, widget: string }
               - { label: Name, name: name, widget: string }
               - { label: E-Mail, name: email, widget: string, required: false }
-              - { label: Foto, name: foto, widget: image, required: false }
+              - { label: Foto, name: foto, widget: image, media_folder: ../../assets/uploads/vorstand, public_folder: ../../assets/uploads/vorstand, required: false }
 
       - name: sponsoren
         label: Sponsoren & Gönner
@@ -265,7 +268,7 @@ collections:
             summary: '{{fields.name}}'
             fields:
               - { label: Name, name: name, widget: string, required: false }
-              - { label: Logo, name: logo, widget: image }
+              - { label: Logo, name: logo, widget: image, media_folder: ../../assets/uploads/sponsoren, public_folder: ../../assets/uploads/sponsoren }
               - { label: Webseite, name: url, widget: string, required: false }
 
       - name: links

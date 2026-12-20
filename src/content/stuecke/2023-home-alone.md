@@ -1,21 +1,21 @@
 ---
 titel: Home Alone
 jahr: 2023
-bild: ../../assets/uploads/2019/10/DSC01925.jpg
+bild: ../../assets/uploads/stuecke/2023-home-alone/DSC01925.jpg
 galerie:
-  - ../../assets/uploads/2019/10/Home_Alone_63.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_58.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_65.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_55.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_47.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_48.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_45.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_29.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_41.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_25.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_23.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_20.jpg
-  - ../../assets/uploads/2019/10/Home_Alone_31.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_63.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_58.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_65.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_55.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_47.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_48.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_45.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_29.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_41.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_25.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_23.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_20.jpg
+  - ../../assets/uploads/stuecke/2023-home-alone/Home_Alone_31.jpg
 ---
 
 ## Home  Alone

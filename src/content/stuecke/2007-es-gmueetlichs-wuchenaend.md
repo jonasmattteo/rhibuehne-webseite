@@ -1,7 +1,7 @@
 ---
 titel: Es gmüetlichs Wuchenänd
 jahr: 2007
-bild: ../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_2.jpg
+bild: ../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_2.jpg
 ---
 
 ## Es gmüetlichs Wuchenänd (2007)
@@ -30,34 +30,34 @@ Als dann aber der Geldkoffer mit der gesamten Beute verschwindet und der angebli
 -   Hans Tanner, Polizeiinspektor (Severin Lamprecht)
 -   Katja Huser, Hausangestellte (Sandra Hangartner)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_3.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_3.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_4.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_4.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_5.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_5.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_6.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_6.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_7.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_7.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_8.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_8.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_9.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_9.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_10.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_10.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_11.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_11.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_12.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_12.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_13.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_13.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_14.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_14.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_15.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_15.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_16.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_16.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_17.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_17.jpg)
 
--   ![](../../assets/uploads/2019/06/2007-Es-gmuetlichs-Wuchenand_1.jpg)
+-   ![](../../assets/uploads/stuecke/2007-es-gmueetlichs-wuchenaend/2007-Es-gmuetlichs-Wuchenand_1.jpg)

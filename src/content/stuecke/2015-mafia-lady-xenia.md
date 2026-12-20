@@ -1,7 +1,7 @@
 ---
 titel: Mafia – Lady Xenia
 jahr: 2015
-bild: ../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_1.jpg
+bild: ../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_1.jpg
 ---
 
 ## Mafia – Lady Xenia (2015)
@@ -27,58 +27,58 @@ Dass die heile Welt auf der Höslialp wieder Einzug hält, Beat seine Traumfrau 
 | David Goldberger | Gast | Walter Schibli |
 | Schwester Magdalena | Diakonissin und Gast | Moni Spühler |
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_2.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_2.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_3.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_3.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_4.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_4.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_5.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_5.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_6.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_6.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_7.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_7.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_8.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_8.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_9.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_9.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_10.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_10.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_11.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_11.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_12.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_12.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_13.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_13.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_14.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_14.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_15.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_15.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_16.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_16.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_17.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_17.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_18.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_18.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_19.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_19.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_20.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_20.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_21.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_21.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_22.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_22.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_23.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_23.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_24.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_24.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_25.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_25.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_26.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_26.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_27.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_27.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_28.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_28.jpg)
 
--   ![](../../assets/uploads/2018/03/2015-Mafia-Lady-Xenia_29.jpg)
+-   ![](../../assets/uploads/stuecke/2015-mafia-lady-xenia/2015-Mafia-Lady-Xenia_29.jpg)

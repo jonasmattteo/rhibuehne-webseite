@@ -12,7 +12,7 @@ Neue Webseite der Rhibühne Eglisau, gebaut mit [Astro](https://astro.build), ge
 | Seiten (Tickets, Über uns, Kontakt …) | `src/content/seiten/*.md` | Seiten |
 | Vorstand, Sponsoren, Links, Kontakt | `src/content/einstellungen/*.json` | Einstellungen |
 | Mitgliederbereich 🔒 | `src/content/mitglieder/*.md` | Mitgliederbereich |
-| Bilder | `src/assets/uploads/` (werden automatisch optimiert) | Medien |
+| Bilder | `src/assets/uploads/<bereich>/<eintrag>/` (werden automatisch optimiert) | wird beim Hochladen automatisch einsortiert |
 
 Jede Änderung im Admin wird als Commit ins GitHub-Repository gespeichert. GitHub Actions baut die Seite danach automatisch neu, und nach ca. 1–2 Minuten ist sie online.
 
@@ -59,14 +59,18 @@ npm run build      # Produktions-Build nach dist/
 npm run preview    # Build lokal ansehen
 ```
 
-`npm run migrate` holt die Inhalte erneut von der alten WordPress-Seite (nur für die einmalige Migration gedacht; überschreibt Dateien in `src/content/`).
-
 ## Struktur
 
 ```
 src/
-  assets/uploads/     Bilder (aus WordPress übernommen + neue Uploads)
-  components/         Header, Footer, Galerie (mit Lightbox), Karten
+  assets/brand/       Logo, Favicon, Ersatz-Titelbild
+  assets/uploads/     Alle Bilder, sortiert wie die Inhalte:
+    stuecke/<jahr-titel>/     Bilder eines Stücks (z. B. stuecke/2025-fisch-schoggi-gmbh/)
+    anlaesse/<jahr-anlass>/   Bilder eines Vereinsanlasses
+    seiten/<seite>/           Bilder fester Seiten
+    startseite/ vorstand/ sponsoren/
+  components/         Header, Footer, Galerie (mit Lightbox), Karten, Ticket-Knopf, Spielplan
+  lib/                Hilfsfunktionen (Reservationsstatus, Verschlüsselung, Navigation)
   content/            Alle Inhalte (Markdown/JSON) – siehe Tabelle oben
   content.config.ts   Schema der Inhalte
   layouts/            Grundlayout

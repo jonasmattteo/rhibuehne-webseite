@@ -1,7 +1,7 @@
 ---
 titel: Chrampf im Altersheim
 jahr: 2009
-bild: ../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_2.jpg
+bild: ../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_2.jpg
 ---
 
 ## Chrampf im Altersheim (2009)
@@ -27,26 +27,26 @@ Der Heimleiter des Altersheimes versucht mit Strafmassnahmen die Senioren einzus
 -   Irma, Altersheimbewohnerin (Silvia Zwinggi)
 -   Bea, Heimservice (Silvia Kramer)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_3.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_3.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_4.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_4.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_5.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_5.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_6.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_6.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_7.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_7.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_8.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_8.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_9.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_9.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_10.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_10.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_11.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_11.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_12.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_12.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_13.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_13.jpg)
 
--   ![](../../assets/uploads/2019/06/2009-Chrampf-im-Altersheim_1.jpg)
+-   ![](../../assets/uploads/stuecke/2009-chrampf-im-altersheim/2009-Chrampf-im-Altersheim_1.jpg)

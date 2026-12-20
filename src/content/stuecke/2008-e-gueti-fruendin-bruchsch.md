@@ -1,7 +1,7 @@
 ---
 titel: E gueti Fründin bruchsch
 jahr: 2008
-bild: ../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_4.jpg
+bild: ../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_4.jpg
 ---
 
 ## E gueti Fründin bruchsch (2008)
@@ -29,26 +29,26 @@ Mit seiner feurigen Geliebten scheint Max Hutterli auch nicht rundum glücklich 
 -   Maske Linda Wüthrich und Claudia Rieser
 -   Technik Damir Pribanic und Antonio Wieland
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_2.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_2.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_3.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_3.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_5.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_5.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_6.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_6.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_7.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_7.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_8.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_8.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_9.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_9.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_10.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_10.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_11.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_11.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_12.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_12.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_13.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_13.jpg)
 
--   ![](../../assets/uploads/2019/06/2008-E-gueti-Frundin-bruchsch_1.jpg)
+-   ![](../../assets/uploads/stuecke/2008-e-gueti-fruendin-bruchsch/2008-E-gueti-Frundin-bruchsch_1.jpg)

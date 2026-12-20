@@ -1,28 +1,28 @@
 ---
 titel: Fisch – Schoggi GmbH
 jahr: 2025
-bild: ../../assets/uploads/2025/04/JM_06636.jpg
+bild: ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/JM_06636.jpg
 galerie:
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_1.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_19.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_18.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_17.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_16.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_15.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_14.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_12.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_13.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_11.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_10.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_9.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_8.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_7.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_6.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_5.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_4.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_3.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_2.jpg
-  - ../../assets/uploads/2025/04/Fisch_Schoggi_GmbH_20.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_1.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_19.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_18.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_17.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_16.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_15.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_14.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_12.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_13.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_11.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_10.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_9.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_8.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_7.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_6.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_5.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_4.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_3.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_2.jpg
+  - ../../assets/uploads/stuecke/2025-fisch-schoggi-gmbh/Fisch_Schoggi_GmbH_20.jpg
 ---
 
 ## **Fisch – Schoggi GmbH**

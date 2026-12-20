@@ -1,19 +1,19 @@
 ---
 titel: Trommeln über Mittag
 jahr: 2019
-bild: ../../assets/uploads/2019/06/Probe-Trommeln-uber-Mittag.jpg
+bild: ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/Probe-Trommeln-uber-Mittag.jpg
 galerie:
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_1.jpg
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_11.jpg
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_8.jpg
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_10.jpg
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_9.jpg
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_7.jpg
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_4.jpg
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_5.jpg
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_6.jpg
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_3.jpg
-  - ../../assets/uploads/2019/06/2019-Trommeln-uber-Mittag_2.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_1.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_11.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_8.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_10.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_9.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_7.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_4.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_5.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_6.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_3.jpg
+  - ../../assets/uploads/stuecke/2019-trommeln-ueber-mittag/2019-Trommeln-uber-Mittag_2.jpg
 ---
 
 ## „Trommeln über Mittag“

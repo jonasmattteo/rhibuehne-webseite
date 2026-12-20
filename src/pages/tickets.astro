@@ -2,7 +2,7 @@
 import Page from '../layouts/Page.astro';
 import SpielplanTabelle from '../components/SpielplanTabelle.astro';
 import { getEntry, render } from 'astro:content';
-import { getReservation } from '../lib/reservation';
+import { getReservation, zuerichZeit } from '../lib/reservation';
 import { url } from '../lib/utils';
 
 const seite = await getEntry('seiten', 'tickets');
@@ -10,6 +10,8 @@ if (!seite) throw new Error('src/content/seiten/tickets.md fehlt');
 const { Content } = await render(seite);
 const r = await getReservation();
 const titel = r.stueck?.titel;
+const erste = r.spiel[0];
+const premiere = erste ? zuerichZeit(`${erste.datum.toISOString().slice(0, 10)}T${erste.zeit ?? '20:00'}`) : undefined;
 const jahr = r.spiel[0]?.datum.toLocaleDateString('de-CH', { timeZone: 'Europe/Zurich', year: 'numeric' });
 ---
 
@@ -17,12 +19,13 @@ const jahr = r.spiel[0]?.datum.toLocaleDateString('de-CH', { timeZone: 'Europe/Z
   <div class="tickets">
     {r.stueck && (
       <>
-        <section data-ticket-show="vorher" class="status status--dark">
+        <section data-ticket-show="vorher" class="status status--accent">
           <span class="kicker">Reservation</span>
           {r.ab ? (
             <>
               <h2>Die Reservation öffnet am {r.abText}</h2>
-              <div class="countdown" data-countdown={r.ab.getTime()} aria-live="polite" hidden>
+              <p class="countdown__label">Noch bis zur Öffnung der Reservation:</p>
+              <div class="countdown" data-countdown={r.ab.getTime()} data-reload aria-live="polite" hidden>
                 <div><strong data-cd="t">–</strong><span>Tage</span></div>
                 <div><strong data-cd="h">–</strong><span>Std.</span></div>
                 <div><strong data-cd="m">–</strong><span>Min.</span></div>
@@ -35,6 +38,16 @@ const jahr = r.spiel[0]?.datum.toLocaleDateString('de-CH', { timeZone: 'Europe/Z
             <>
               <h2>Die Reservation ist noch nicht offen.</h2>
               <p>Das Datum, ab dem du Plätze reservieren kannst, geben wir hier bald bekannt.</p>
+              {premiere && (
+                <>
+              <p class="countdown__label">Noch bis zur Premiere:</p>
+                  <div class="countdown" data-countdown={premiere.getTime()} aria-live="polite" hidden>
+                    <div><strong data-cd="t">–</strong><span>Tage</span></div>
+                    <div><strong data-cd="h">–</strong><span>Std.</span></div>
+                    <div><strong data-cd="m">–</strong><span>Min.</span></div>
+                  </div>
+                </>
+              )}
             </>
           )}
         </section>
@@ -48,7 +61,7 @@ const jahr = r.spiel[0]?.datum.toLocaleDateString('de-CH', { timeZone: 'Europe/Z
           )}
         </section>
 
-        <section data-ticket-show="ausverkauft" class="status status--dark">
+        <section data-ticket-show="ausverkauft" class="status status--accent">
           <span class="kicker">Reservation</span>
           <h2>Alle Vorstellungen sind ausverkauft.</h2>
           <p>{r.hinweis ?? 'Vielen Dank für das grosse Interesse! Ob kurzfristig noch Plätze frei werden, erfährst du per E-Mail an tickets@rhibuehne.ch.'}</p>
@@ -84,10 +97,11 @@ const jahr = r.spiel[0]?.datum.toLocaleDateString('de-CH', { timeZone: 'Europe/Z
   const cd = document.querySelector<HTMLElement>('[data-countdown]');
   if (cd && document.documentElement.dataset.ticket === 'vorher') {
     const ziel = Number(cd.dataset.countdown);
+    const neuLaden = cd.hasAttribute('data-reload');
     const set = (k: string, v: number) => (cd.querySelector(`[data-cd="${k}"]`)!.textContent = String(v));
     const tick = () => {
       const rest = ziel - Date.now();
-      if (rest <= 0) return location.reload();
+      if (rest <= 0) return neuLaden ? location.reload() : (cd.hidden = true);
       set('t', Math.floor(rest / 86_400_000));
       set('h', Math.floor((rest / 3_600_000) % 24));
       set('m', Math.floor((rest / 60_000) % 60));
@@ -101,16 +115,16 @@ const jahr = r.spiel[0]?.datum.toLocaleDateString('de-CH', { timeZone: 'Europe/Z
 <style>
   .tickets { display: grid; gap: clamp(28px, 4vw, 44px); }
   .status { background: var(--paper-2); border-radius: var(--radius); padding: clamp(24px, 4vw, 44px); }
-  .status--dark { background: var(--ink); color: #d9d4c7; }
-  .status--dark h2 { color: var(--white); }
+  .status--accent { background: var(--white); border-top: 6px solid var(--yellow); box-shadow: var(--shadow); }
   .status h2 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); margin: 0.35em 0 0.5em; max-width: 26ch; }
   .status p { max-width: 60ch; margin: 0; }
   .status__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 1.4rem; }
-  .countdown { display: flex; gap: 12px; margin-top: 1.2rem; }
+  .countdown__label { margin-top: 1.4rem !important; font-weight: 600; color: var(--muted); font-size: 0.92rem; }
+  .countdown { display: flex; gap: 12px; margin-top: 0.6rem; }
   .countdown[hidden] { display: none; }
-  .countdown div { background: rgb(255 255 255 / 0.06); border-radius: 12px; padding: 12px 18px; min-width: 88px; display: grid; }
-  .countdown strong { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1; color: var(--yellow); font-variant-numeric: tabular-nums; }
-  .countdown span { font-size: 0.85rem; }
+  .countdown div { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; min-width: 88px; display: grid; }
+  .countdown strong { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .countdown span { font-size: 0.85rem; color: var(--muted); }
   .embed { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
   .embed iframe { border: 0; min-height: 70vh; display: block; }
   .hint { font-size: 0.9rem; color: var(--muted); padding: 12px 18px; margin: 0; border-top: 1px solid var(--line); }

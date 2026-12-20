@@ -1,19 +1,19 @@
 ---
 titel: Nume Zoff mit em Stoff
 jahr: 2016
-bild: ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_4.jpg
+bild: ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_4.jpg
 galerie:
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_2.jpg
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_3.jpg
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_5.jpg
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_6.jpg
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_7.jpg
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_8.jpg
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_9.jpg
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_10.jpg
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_11.jpg
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_12.jpg
-  - ../../assets/uploads/2018/03/2016-Nume-Zoff-mit-em-Stoff_1.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_2.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_3.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_5.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_6.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_7.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_8.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_9.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_10.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_11.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_12.jpg
+  - ../../assets/uploads/stuecke/2016-nume-zoff-mit-em-stoff/2016-Nume-Zoff-mit-em-Stoff_1.jpg
 ---
 
 ## „Nume Zoff mit em Stoff“ (2016)
@@ -25,7 +25,7 @@ Franz Grüeniger rackert sich tagtäglich mit traditionellem Gemüseanbau ab um 
 
 Ein 13-minütiger Zusammenschnitt unseres Stücks findest du auf
 
-![](../../assets/uploads/2019/06/you-tube-3383601_640.png)
+[▶ Video auf YouTube ansehen](https://youtu.be/3tFmT3ryLKY)
 
 ## Darsteller:
 

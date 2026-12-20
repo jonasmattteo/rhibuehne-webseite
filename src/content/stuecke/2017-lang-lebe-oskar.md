@@ -1,23 +1,23 @@
 ---
 titel: Lang Lebe Oskar
 jahr: 2017
-bild: ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_2.jpg
+bild: ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_2.jpg
 galerie:
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_3.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_4.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_5.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_6.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_7.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_8.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_9.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_10.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_11.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_12.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_13.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_14.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_15.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_16.jpg
-  - ../../assets/uploads/2018/03/2017-Lang-Lebe-Oskar_1.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_3.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_4.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_5.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_6.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_7.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_8.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_9.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_10.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_11.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_12.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_13.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_14.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_15.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_16.jpg
+  - ../../assets/uploads/stuecke/2017-lang-lebe-oskar/2017-Lang-Lebe-Oskar_1.jpg
 ---
 
 ## „Lang lebe Oskar“ (2017)
@@ -29,7 +29,7 @@ In Tössriederen ist nichts mehr wie es war, als bekannt wird, dass einer der Be
 
 Einen 20-minütigen Zusammenschnitt unseres Stücks finden Sie auf:
 
-![](../../assets/uploads/2019/06/you-tube-3383601_640.png)
+[▶ Video auf YouTube ansehen](https://youtu.be/7Nn-tbdxIEA)
 
 ## Darsteller:
 

@@ -1,20 +1,20 @@
 ---
 titel: Der Bankraub
 jahr: 2014
-bild: ../../assets/uploads/2019/06/2014-Der-Bankraub_2.jpg
+bild: ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_2.jpg
 galerie:
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_3.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_4.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_5.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_6.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_7.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_8.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_9.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_10.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_11.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_12.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_13.jpg
-  - ../../assets/uploads/2019/06/2014-Der-Bankraub_1.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_3.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_4.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_5.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_6.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_7.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_8.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_9.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_10.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_11.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_12.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_13.jpg
+  - ../../assets/uploads/stuecke/2014-der-bankraub/2014-Der-Bankraub_1.jpg
 ---
 
 ## Der Bankraub (E chaootischi Grichtsverhandlig) Sommer 2014
@@ -28,7 +28,7 @@ Herr und Frau Hösli sind wegen einem Bankraub angeklagt. Was Herr und Frau Rich
 
 Ausschnitt ansehen auf YouTube:
 
-![](../../assets/uploads/2019/06/you-tube-3383601_640.png)
+[▶ Video auf YouTube ansehen](https://youtu.be/sx6KYx8tDt4)
 
 ##  **Darsteller und Mitwirkende:**
 

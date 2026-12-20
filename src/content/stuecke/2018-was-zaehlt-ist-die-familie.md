@@ -1,27 +1,27 @@
 ---
 titel: Was zählt ist die Familie
 jahr: 2018
-bild: ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_2.jpg
+bild: ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_2.jpg
 galerie:
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_3.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_4.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_5.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_6.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_7.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_8.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_9.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_10.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_11.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_12.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_13.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_14.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_15.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_16.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_17.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_18.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_19.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_20.jpg
-  - ../../assets/uploads/2019/06/2018-Was-zahlt-ist-die-Familie_1.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_3.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_4.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_5.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_6.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_7.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_8.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_9.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_10.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_11.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_12.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_13.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_14.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_15.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_16.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_17.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_18.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_19.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_20.jpg
+  - ../../assets/uploads/stuecke/2018-was-zaehlt-ist-die-familie/2018-Was-zahlt-ist-die-Familie_1.jpg
 ---
 
 ## „Was zählt, ist die Familie!“ (2018)
@@ -38,7 +38,7 @@ Als er ihnen ankündigt, er werde sie verlassen, um in London beruflich Karriere
 
 Einen 20-minütigen Zusammenschnitt unseres Stücks finden Sie auf:
 
-![](../../assets/uploads/2019/06/you-tube-3383601_640.png)
+[▶ Video auf YouTube ansehen](https://www.youtube.com/watch?v=ZD-4MPaw_D0)
 
 ## Darsteller:
 

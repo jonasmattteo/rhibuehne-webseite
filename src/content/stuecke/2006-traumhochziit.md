@@ -1,7 +1,7 @@
 ---
 titel: Traumhochziit
 jahr: 2006
-bild: ../../assets/uploads/2019/06/2006-Traumhochzyt.jpg
+bild: ../../assets/uploads/stuecke/2006-traumhochziit/2006-Traumhochzyt.jpg
 ---
 
 ## Traumhochziit (2006)

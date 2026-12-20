@@ -1,7 +1,7 @@
 ---
 titel: Alles uf Chrankeschii
 jahr: 2013
-bild: ../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_1.jpg
+bild: ../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_1.jpg
 ---
 
 ## „Alles uf Chrankeschii“ (2013)
@@ -41,30 +41,30 @@ Irrwitzige und turbulente Situationen – … alles auf Krankenschein!
 | Theaterbeiz | Remy & Stefan Lauffer |
 | Kasse | Esther & Yasa Gubser-Kodagoda |
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_2.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_2.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_3.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_3.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_4.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_4.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_5.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_5.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_6.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_6.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_7.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_7.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_8.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_8.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_9.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_9.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_10.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_10.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_11.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_11.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_12.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_12.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_13.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_13.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_14.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_14.jpg)
 
--   ![](../../assets/uploads/2019/06/2013-Alles-uf-Chrankeschii_15.jpg)
+-   ![](../../assets/uploads/stuecke/2013-alles-uf-chrankeschii/2013-Alles-uf-Chrankeschii_15.jpg)

@@ -1,7 +1,7 @@
 ---
 titel: WG wider Willen
 jahr: 2012
-bild: ../../assets/uploads/2019/06/2012-WG-wider-Willen_4.jpg
+bild: ../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_4.jpg
 ---
 
 ## WG wider Willen (2012)
@@ -36,22 +36,22 @@ Fetzige Wortgefechte und raffinierte Intrigen geben sich die Hand. „WG wider W
 | Theaterbeiz | Remy & Stefan Lauffer |
 | Kasse | Esther Gubser-Kodagoda |
 
--   ![](../../assets/uploads/2019/06/2012-WG-wider-Willen_2.jpg)
+-   ![](../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_2.jpg)
 
--   ![](../../assets/uploads/2019/06/2012-WG-wider-Willen_3.jpg)
+-   ![](../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_3.jpg)
 
--   ![](../../assets/uploads/2019/06/2012-WG-wider-Willen_5.jpg)
+-   ![](../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_5.jpg)
 
--   ![](../../assets/uploads/2019/06/2012-WG-wider-Willen_6.jpg)
+-   ![](../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_6.jpg)
 
--   ![](../../assets/uploads/2019/06/2012-WG-wider-Willen_7.jpg)
+-   ![](../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_7.jpg)
 
--   ![](../../assets/uploads/2019/06/2012-WG-wider-Willen_8.jpg)
+-   ![](../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_8.jpg)
 
--   ![](../../assets/uploads/2019/06/2012-WG-wider-Willen_9.jpg)
+-   ![](../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_9.jpg)
 
--   ![](../../assets/uploads/2019/06/2012-WG-wider-Willen_10.jpg)
+-   ![](../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_10.jpg)
 
--   ![](../../assets/uploads/2019/06/2012-WG-wider-Willen_11.jpg)
+-   ![](../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_11.jpg)
 
--   ![](../../assets/uploads/2019/06/2012-WG-wider-Willen_1.jpg)
+-   ![](../../assets/uploads/stuecke/2012-wg-wider-willen/2012-WG-wider-Willen_1.jpg)

@@ -1,27 +1,27 @@
 ---
 titel: Der Hexer
 jahr: 2024
-bild: ../../assets/uploads/2024/04/JM_03379-2.jpg
+bild: ../../assets/uploads/stuecke/2024-der-hexer/JM_03379-2.jpg
 galerie:
-  - ../../assets/uploads/2024/04/JM_03086.jpg
-  - ../../assets/uploads/2024/04/JM_03309.jpg
-  - ../../assets/uploads/2024/04/JM_03252.jpg
-  - ../../assets/uploads/2024/04/JM_03121.jpg
-  - ../../assets/uploads/2024/04/JM_03067.jpg
-  - ../../assets/uploads/2024/04/JM_03007.jpg
-  - ../../assets/uploads/2024/04/JM_02989.jpg
-  - ../../assets/uploads/2024/04/JM_02920.jpg
-  - ../../assets/uploads/2024/04/JM_02980.jpg
-  - ../../assets/uploads/2024/04/JM_02948.jpg
-  - ../../assets/uploads/2024/04/JM_02888.jpg
-  - ../../assets/uploads/2024/04/JM_02900.jpg
-  - ../../assets/uploads/2024/04/JM_02896.jpg
-  - ../../assets/uploads/2024/04/JM_02899.jpg
-  - ../../assets/uploads/2024/04/JM_02781.jpg
-  - ../../assets/uploads/2024/04/JM_02859.jpg
-  - ../../assets/uploads/2024/04/JM_02733.jpg
-  - ../../assets/uploads/2024/04/JM_02756.jpg
-  - ../../assets/uploads/2024/04/JM_02736.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_03086.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_03309.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_03252.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_03121.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_03067.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_03007.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02989.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02920.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02980.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02948.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02888.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02900.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02896.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02899.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02781.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02859.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02733.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02756.jpg
+  - ../../assets/uploads/stuecke/2024-der-hexer/JM_02736.jpg
 ---
 
 ## Der Hexer

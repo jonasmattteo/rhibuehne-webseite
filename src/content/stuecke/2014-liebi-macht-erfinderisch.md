@@ -1,7 +1,7 @@
 ---
 titel: Liebi macht erfinderisch
 jahr: 2014
-bild: ../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_11.jpg
+bild: ../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_11.jpg
 ---
 
 ## Liebi macht erfinderisch (2014)
@@ -25,42 +25,42 @@ Wie nun noch ein neuer Nachbar auftaucht, gerät die verzweifelte Lage der beide
 | Bobby Baumann | Modedesigner | Alfons Müller |
 | Journalistin |  | Lisa Mühlemann |
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_2.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_2.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_3.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_3.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_4.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_4.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_5.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_5.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_6.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_6.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_7.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_7.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_8.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_8.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_9.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_9.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_10.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_10.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_12.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_12.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_13.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_13.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_14.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_14.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_15.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_15.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_16.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_16.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_17.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_17.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_18.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_18.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_19.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_19.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_20.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_20.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_21.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_21.jpg)
 
--   ![](../../assets/uploads/2018/03/2014-Liebi-macht-erfinderisch_1.jpg)
+-   ![](../../assets/uploads/stuecke/2014-liebi-macht-erfinderisch/2014-Liebi-macht-erfinderisch_1.jpg)
