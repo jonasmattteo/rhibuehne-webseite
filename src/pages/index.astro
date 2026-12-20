@@ -21,6 +21,17 @@ const premiere = start.aktuell.premiere;
 const tageBisPremiere = premiere ? Math.ceil((premiere.getTime() - Date.now()) / 86_400_000) : undefined;
 const premiereText = premiere?.toLocaleDateString('de-CH', { weekday: 'long', day: 'numeric', month: 'long' });
 
+const stueck = start.stueck;
+const tz = { timeZone: 'Europe/Zurich' } as const;
+const spieltag = (d: Date) => ({
+  tag: d.toLocaleDateString('de-CH', { ...tz, weekday: 'short' }).replace('.', ''),
+  datum: d.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long' }),
+});
+const spiel = stueck?.auffuehrungen ?? [];
+const zeitraumText = spiel.length
+  ? `${spiel[0].datum.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long' })} – ${spiel.at(-1)!.datum.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long', year: 'numeric' })}`
+  : undefined;
+
 const saison = start.saison;
 const saisonBilder = saison?.bilder ?? [];
 const kurzDatum = (d?: Date) => d?.toLocaleDateString('de-CH', { day: 'numeric', month: 'short' });
@@ -46,7 +57,9 @@ const captions = saisonBilder.map((b) => [kurzDatum(b.datum), b.text].filter(Boo
       </div>
       <div class="hero__actions">
         <a class="btn btn--yellow" href={url('/tickets')}>Tickets & Reservation</a>
-        {neuestes && <a class="btn btn--ghost-light" href={url(`/archiv/${neuestes.id}/`)}>Zuletzt gespielt: {neuestes.data.titel}</a>}
+        {stueck
+          ? <a class="btn btn--ghost-light" href="#spielplan">Spieldaten</a>
+          : neuestes && <a class="btn btn--ghost-light" href={url(`/archiv/${neuestes.id}/`)}>Zuletzt gespielt: {neuestes.data.titel}</a>}
       </div>
     </div>
     {start.titelbild?.bildnachweis && (
@@ -56,6 +69,51 @@ const captions = saisonBilder.map((b) => [kurzDatum(b.datum), b.text].filter(Boo
     )}
   </section>
   <div class="checker" aria-hidden="true"></div>
+
+  {stueck && (
+    <section class="section stueck" id="stueck">
+      <div class="wrap">
+        <div class="stueck__head">
+          <div>
+            <span class="kicker">Aktuelles Stück</span>
+            <h2>{stueck.titel}</h2>
+            {zeitraumText && <span class="badge">{zeitraumText}</span>}
+            {stueck.untertitel && <p class="stueck__untertitel">{stueck.untertitel}</p>}
+            {stueck.regie && <p class="stueck__regie">{stueck.regie.split('\n').map((z, i) => <>{i > 0 && <br />}{z}</>)}</p>}
+          </div>
+          {stueck.bild && (
+            <div class="stueck__media">
+              <Image src={stueck.bild} alt={`Probe zu «${stueck.titel}»`} width={1000} />
+            </div>
+          )}
+        </div>
+        <div class="stueck__body">
+          <div class="prose">
+            {absaetze(stueck.text).map((p) => <p>{p}</p>)}
+          </div>
+          {spiel.length > 0 && (
+            <aside class="spielplan" id="spielplan" aria-labelledby="spielplan-titel">
+              <h3 id="spielplan-titel">Spieldaten</h3>
+              <ol>
+                {spiel.map((a) => {
+                  const t = spieltag(a.datum);
+                  return (
+                    <li class={a.hinweis ? 'is-special' : undefined}>
+                      <span class="spielplan__tag">{t.tag}</span>
+                      <span class="spielplan__datum">{t.datum}</span>
+                      <span class="spielplan__zeit">{a.zeit}</span>
+                      {a.hinweis && <span class="spielplan__hinweis">{a.hinweis}</span>}
+                    </li>
+                  );
+                })}
+              </ol>
+              <a class="btn btn--yellow" href={url('/tickets')}>Tickets reservieren</a>
+            </aside>
+          )}
+        </div>
+      </div>
+    </section>
+  )}
 
   {saison && (
     <section class="section saison">
@@ -174,6 +232,27 @@ const captions = saisonBilder.map((b) => [kurzDatum(b.datum), b.text].filter(Boo
   .section-head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; margin-bottom: 28px; }
   .section-head h2 { margin: 0.25em 0 0; }
   .section--tint { background: var(--paper-2); }
+
+  .stueck__head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); align-items: center; margin-bottom: clamp(28px, 4vw, 48px); }
+  .stueck__head h2 { margin: 0.3em 0 0.4em; font-size: clamp(2.2rem, 6vw, 4.2rem); }
+  .stueck__untertitel { font-family: var(--font-display); font-size: clamp(1.15rem, 2vw, 1.4rem); margin: 1em 0 0.4em; }
+  .stueck__regie { color: var(--muted); margin: 0; }
+  .stueck__media :global(img) { border-radius: var(--radius); box-shadow: var(--shadow); width: 100%; max-height: 520px; object-fit: cover; }
+  .stueck__body { display: grid; grid-template-columns: minmax(0, 3fr) minmax(280px, 2fr); gap: clamp(24px, 5vw, 64px); align-items: start; }
+  .spielplan { background: var(--ink); color: var(--paper); border-radius: var(--radius); padding: clamp(20px, 3vw, 28px); position: sticky; top: 96px; }
+  .spielplan h3 { color: var(--yellow); margin: 0 0 0.6em; }
+  .spielplan ol { list-style: none; margin: 0 0 1.2rem; padding: 0; }
+  .spielplan li { display: grid; grid-template-columns: 2.6ch 1fr auto; gap: 4px 12px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid rgb(255 255 255 / 0.12); }
+  .spielplan__tag { color: #a9a395; font-size: 0.85rem; }
+  .spielplan__datum { font-weight: 600; }
+  .spielplan__zeit { font-variant-numeric: tabular-nums; }
+  .spielplan__hinweis { grid-column: 2 / -1; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--yellow); }
+  .spielplan .btn { width: 100%; justify-content: center; }
+  @media (max-width: 800px) {
+    .stueck__head, .stueck__body { grid-template-columns: 1fr; }
+    .stueck__media { order: -1; }
+    .spielplan { position: static; }
+  }
 
   .saison__text { color: var(--muted); margin: 0.6em 0 0; max-width: 56ch; }
   .countdown { background: var(--ink); color: var(--paper); border-radius: var(--radius); padding: 14px 20px; display: flex; align-items: baseline; gap: 10px; }

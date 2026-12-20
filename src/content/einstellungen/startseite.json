@@ -6,13 +6,116 @@
     "bildnachweisLink": ""
   },
   "aktuell": {
-    "titel": "Saison 2027",
-    "text": "Wir sind bereits wieder fleissig am proben. Seid gespannt auf unser neues Stück. In Kürze werden wir euch näheres zum Stück bekannt geben und ein paar Schnappschüsse aus den Proben ergänzen."
+    "titel": "Sicher isch sicher",
+    "text": "Unsere Komödie für die Saison 2027: zwölf Vorstellungen vom 26. Februar bis 20. März 2027.",
+    "premiere": "2027-02-26"
+  },
+  "stueck": {
+    "titel": "Sicher isch sicher",
+    "untertitel": "Komödie in 3 Akten von Kamil Krejči",
+    "regie": "Regie: Gabi Keller\nCo-Regie: Susanne Kriesi",
+    "text": "Ein hochmoderner Schutzkeller, bestens ausgerüstet und bereit für alle Eventualitäten. Eigentlich kann hier nichts schiefgehen. Eigentlich …\n\nBei der feierlichen Eröffnung läuft zunächst alles nach Plan. Doch ein kleiner Zwischenfall mit der Technik hat ungeahnte Folgen: Plötzlich sitzen acht Menschen im Schutzkeller fest. Kein Entkommen, kein direkter Kontakt zur Aussenwelt und eine Situation, die so ganz und gar nicht vorgesehen war.\n\nWas tun, wenn ausgerechnet der Ort, der Sicherheit verspricht, zur unfreiwilligen Endstation wird? Wenn unterschiedliche Charaktere auf engstem Raum aufeinandertreffen und die Nerven langsam blank liegen?\n\nMit viel Humor, überraschenden Wendungen und einer gehörigen Portion Situationskomik zeigt sich: Nicht immer läuft alles nach Plan – und manchmal ist weniger Sicherheit vielleicht doch mehr!\n\nFreuen Sie sich auf eine turbulente Komödie, bei der garantiert kein Auge trocken bleibt. Denn eines ist sicher: Sicher ist sicher … oder etwa nicht?",
+    "bild": "../../assets/uploads/sicher-isch-sicher/probe-04.jpg",
+    "auffuehrungen": [
+      {
+        "datum": "2027-02-26",
+        "zeit": "20:00",
+        "hinweis": "Premiere"
+      },
+      {
+        "datum": "2027-02-27",
+        "zeit": "20:00"
+      },
+      {
+        "datum": "2027-03-03",
+        "zeit": "20:00"
+      },
+      {
+        "datum": "2027-03-05",
+        "zeit": "20:00"
+      },
+      {
+        "datum": "2027-03-06",
+        "zeit": "20:00"
+      },
+      {
+        "datum": "2027-03-08",
+        "zeit": "20:00"
+      },
+      {
+        "datum": "2027-03-12",
+        "zeit": "20:00"
+      },
+      {
+        "datum": "2027-03-13",
+        "zeit": "20:00"
+      },
+      {
+        "datum": "2027-03-14",
+        "zeit": "14:30"
+      },
+      {
+        "datum": "2027-03-17",
+        "zeit": "20:00"
+      },
+      {
+        "datum": "2027-03-19",
+        "zeit": "20:00"
+      },
+      {
+        "datum": "2027-03-20",
+        "zeit": "20:00",
+        "hinweis": "Dernière"
+      }
+    ]
   },
   "saison": {
     "titel": "Hinter den Kulissen",
     "text": "Schnappschüsse aus den Proben – in Farbe gibt's sie nach der Saison im Archiv.",
-    "bilder": []
+    "bilder": [
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-01.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-02.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-03.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-05.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-06.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-07.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-08.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-09.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-10.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-11.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-12.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-13.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-14.jpg"
+      },
+      {
+        "bild": "../../assets/uploads/sicher-isch-sicher/probe-15.jpg"
+      }
+    ]
   },
   "hinweise": [
     {

@@ -73,6 +73,24 @@ const startseite = defineCollection({
         text: z.string().default(''),
         premiere: z.coerce.date().optional(),
       }),
+      stueck: z
+        .object({
+          titel: z.string(),
+          untertitel: z.string().optional(),
+          regie: z.string().optional(),
+          text: z.string().default(''),
+          bild: image().optional(),
+          auffuehrungen: z
+            .array(
+              z.object({
+                datum: z.coerce.date(),
+                zeit: z.string().optional(),
+                hinweis: z.string().optional(),
+              }),
+            )
+            .default([]),
+        })
+        .optional(),
       saison: z
         .object({
           titel: z.string().default('Hinter den Kulissen'),
