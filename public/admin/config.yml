@@ -203,6 +203,25 @@ collections:
                   - { label: Datum, name: datum, widget: datetime, time_format: false, date_format: DD.MM.YYYY, format: YYYY-MM-DD }
                   - { label: Uhrzeit, name: zeit, widget: string, default: '20:00' }
                   - { label: Hinweis, name: hinweis, widget: string, required: false, hint: 'z. B. Premiere, Dernière' }
+              - label: Besetzung
+                name: besetzung
+                widget: list
+                required: false
+                summary: '{{fields.rolle}} – {{fields.name}}'
+                fields:
+                  - { label: Rolle, name: rolle, widget: string }
+                  - { label: Beschreibung der Rolle, name: beschreibung, widget: string, required: false, hint: 'z. B. „Stadtpräsident“' }
+                  - { label: Gespielt von, name: name, widget: string }
+                  - { label: Foto, name: foto, widget: image, required: false, media_folder: ../../assets/uploads/startseite/ensemble, public_folder: ../../assets/uploads/startseite/ensemble }
+              - label: Hinter der Bühne
+                name: team
+                widget: list
+                required: false
+                summary: '{{fields.funktion}}'
+                fields:
+                  - { label: Aufgabe, name: funktion, widget: string, hint: 'z. B. Regie, Maske, Technik' }
+                  - { label: Namen, name: namen, widget: text, hint: Eine Zeile pro Person. }
+                  - { label: Foto, name: foto, widget: image, required: false, media_folder: ../../assets/uploads/startseite/ensemble, public_folder: ../../assets/uploads/startseite/ensemble }
               - label: Reservation
                 name: reservation
                 widget: object

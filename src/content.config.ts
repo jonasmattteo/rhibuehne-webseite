@@ -89,6 +89,25 @@ const startseite = defineCollection({
               }),
             )
             .default([]),
+          besetzung: z
+            .array(
+              z.object({
+                rolle: z.string(),
+                beschreibung: z.string().optional(),
+                name: z.string(),
+                foto: image().optional(),
+              }),
+            )
+            .default([]),
+          team: z
+            .array(
+              z.object({
+                funktion: z.string(),
+                namen: z.string(),
+                foto: image().optional(),
+              }),
+            )
+            .default([]),
           reservation: z
             .object({
               ab: z.string().optional(),

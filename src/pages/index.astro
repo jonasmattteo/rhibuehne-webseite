@@ -100,6 +100,47 @@ const captions = saisonBilder.map((b) => [kurzDatum(b.datum), b.text].filter(Boo
     </section>
   )}
 
+  {stueck && (stueck.besetzung.length > 0 || stueck.team.length > 0) && (
+    <section class="section section--tint ensemble" id="besetzung">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="kicker">{stueck.titel}</span>
+            <h2>Besetzung</h2>
+          </div>
+        </div>
+        <ul class="cast">
+          {stueck.besetzung.map((p) => (
+            <li class="person">
+              {p.foto && <Image src={p.foto} alt={p.name} widths={[360, 540]} sizes="(max-width: 600px) 50vw, 270px" />}
+              <div class="person__text">
+                <strong>{p.rolle}</strong>
+                {p.beschreibung && <span class="person__info">{p.beschreibung}</span>}
+                <span class="person__name">gespielt von {p.name}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
+        {stueck.team.length > 0 && (
+          <>
+            <h3 class="team__titel">Hinter der Bühne</h3>
+            <ul class="cast cast--team">
+              {stueck.team.map((t) => (
+                <li class="person">
+                  {t.foto ? <Image src={t.foto} alt={t.namen.replace('\n', ' und ')} widths={[360, 540]} sizes="(max-width: 600px) 50vw, 270px" /> : <div class="person__platzhalter" aria-hidden="true"></div>}
+                  <div class="person__text">
+                    <strong>{t.funktion}</strong>
+                    <span class="person__name">{t.namen.split('\n').map((n, i) => <>{i > 0 && <br />}{n}</>)}</span>
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </>
+        )}
+      </div>
+    </section>
+  )}
+
   {saison && (
     <section class="section saison">
       <div class="wrap">
@@ -228,6 +269,16 @@ const captions = saisonBilder.map((b) => [kurzDatum(b.datum), b.text].filter(Boo
     .stueck__head { grid-template-columns: 1fr; }
     .stueck__media { order: -1; }
   }
+
+  .cast { list-style: none; margin: 0; padding: 0; display: grid; gap: clamp(14px, 2vw, 22px); grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); }
+  .person { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+  .person :global(img), .person__platzhalter { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 50% 30%; filter: grayscale(1); display: block; }
+  .person__platzhalter { background: repeating-linear-gradient(135deg, #e9e4d8 0 8px, #e2dccf 8px 16px); }
+  .person__text { padding: 14px 16px 16px; display: grid; gap: 2px; }
+  .person__text strong { font-family: var(--font-display); font-size: 1.15rem; font-weight: 650; line-height: 1.2; }
+  .person__info { color: var(--muted); font-size: 0.9rem; }
+  .person__name { margin-top: 6px; font-weight: 600; font-size: 0.95rem; }
+  .team__titel { margin: clamp(36px, 5vw, 56px) 0 18px; font-size: clamp(1.4rem, 2.6vw, 1.9rem); }
 
   .saison__text { color: var(--muted); margin: 0.6em 0 0; max-width: 56ch; }
   .countdown { background: var(--ink); color: var(--paper); border-radius: var(--radius); padding: 14px 20px; display: flex; align-items: baseline; gap: 10px; }

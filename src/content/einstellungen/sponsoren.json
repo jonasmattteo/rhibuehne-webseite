@@ -1,89 +1,81 @@
 {
-  "titel": "Unsere Gönner und Sponsoren in dieser Saison",
+  "titel": "Unsere Gönner und Sponsoren in der Saison 2027",
   "sponsoren": [
     {
-      "name": "",
-      "logo": "../../assets/uploads/sponsoren/images.png"
+      "name": "Graf Gebrüder AG",
+      "logo": "../../assets/uploads/sponsoren/graf-gebrueder-ag.png",
+      "url": "https://www.graf-gebrueder-ag.ch"
+    },
+    {
+      "name": "Lee Sanitär",
+      "logo": "../../assets/uploads/sponsoren/lee-sanitaer.png"
     },
     {
       "name": "Garage Neukom AG",
-      "logo": "../../assets/uploads/sponsoren/Screenshot-2023-01-22-at-15.29.17-scaled.jpg"
+      "logo": "../../assets/uploads/sponsoren/garage-neukom.png"
     },
     {
-      "name": "Lee Painter AG",
-      "logo": "../../assets/uploads/sponsoren/Screenshot-2023-01-22-at-15.28.51.jpg"
+      "name": "Zürcher Kantonalbank",
+      "logo": "../../assets/uploads/sponsoren/zuercher-kantonalbank.png",
+      "url": "https://www.zkb.ch/sponsoring"
     },
     {
-      "name": "Harder-Lackierungen",
-      "logo": "../../assets/uploads/sponsoren/Screenshot-2023-01-22-at-15.28.23.jpg"
+      "name": "Elektro Rupp",
+      "logo": "../../assets/uploads/sponsoren/elektro-rupp.jpg"
     },
     {
-      "name": "",
-      "logo": "../../assets/uploads/sponsoren/Screenshot-2023-01-22-at-15.27.13.jpg"
-    },
-    {
-      "name": "Sigrist",
-      "logo": "../../assets/uploads/sponsoren/Screenshot-2023-01-22-at-15.26.50.jpg"
-    },
-    {
-      "name": "Zasag",
-      "logo": "../../assets/uploads/sponsoren/Screenshot-2023-01-22-at-15.26.27.jpg"
+      "name": "Harder Lackierungen GmbH",
+      "logo": "../../assets/uploads/sponsoren/harder-lackierungen.png",
+      "url": "https://www.harder-lackierungen.ch"
     },
     {
       "name": "Hans Dünki Rafz",
-      "logo": "../../assets/uploads/sponsoren/Screenshot-2023-01-22-at-15.25.50.jpg"
+      "logo": "../../assets/uploads/sponsoren/hans-duenki.png"
     },
     {
-      "name": "ZKB",
-      "logo": "../../assets/uploads/sponsoren/Screenshot-2023-01-22-at-15.24.37.jpg"
+      "name": "Garage Sigrist Rafz",
+      "logo": "../../assets/uploads/sponsoren/garage-sigrist.jpg"
     },
     {
-      "name": "M&M",
-      "logo": "../../assets/uploads/sponsoren/Screenshot-2023-01-22-at-15.24.01.jpg"
+      "name": "Leib & Gut Umweltservice GmbH",
+      "logo": "../../assets/uploads/sponsoren/leib-und-gut.jpg"
+    },
+    {
+      "name": "Metzgerei & Lebensmittel Sigrist",
+      "logo": "../../assets/uploads/sponsoren/metzgerei-sigrist.png"
+    },
+    {
+      "name": "Lee Painter AG",
+      "logo": "../../assets/uploads/sponsoren/lee-painter.jpg",
+      "url": "https://www.leepainter.ch"
     },
     {
       "name": "Zweirad Zwinggi",
-      "logo": "../../assets/uploads/sponsoren/Screenshot-2023-01-22-at-15.23.51.jpg"
+      "logo": "../../assets/uploads/sponsoren/zweirad-zwinggi.png",
+      "url": "https://www.zweiradzwinggi.ch"
     },
     {
-      "name": "lee sanitaer ag",
-      "logo": "../../assets/uploads/sponsoren/lee_sanitaer_ag_v_zuschnitt.png"
+      "name": "Schmid",
+      "logo": "../../assets/uploads/sponsoren/schmid.png"
     },
     {
-      "name": "Rhibühne 1",
-      "logo": "../../assets/uploads/sponsoren/Rhibuehne_1.jpg"
+      "name": "Kramer + Rutishauser Schreinerei Holzbau",
+      "logo": "../../assets/uploads/sponsoren/kramer-rutishauser.png",
+      "url": "https://www.kr-holz.ch"
     },
     {
-      "name": "csm ElektroRupp Busheck 2000x710 plot  002  27a8acc6c4",
-      "logo": "../../assets/uploads/sponsoren/csm_ElektroRupp_Busheck_2000x710_plot__002__27a8acc6c4.gif"
+      "name": "Wischniewski Spenglerei",
+      "logo": "../../assets/uploads/sponsoren/wischniewski.png",
+      "url": "https://www.wischniewski.ch"
     },
     {
-      "name": "8. Garage Sigrist",
-      "logo": "../../assets/uploads/sponsoren/8.-Garage-Sigrist.jpg"
+      "name": "Weinbaugenossenschaft Eglisau",
+      "logo": "../../assets/uploads/sponsoren/weinbaugenossenschaft-eglisau.jpg"
     },
     {
-      "name": "15.Version Logo 02 Lang",
-      "logo": "../../assets/uploads/sponsoren/15.Version_Logo_02_Lang.jpeg"
-    },
-    {
-      "name": "Bildschirmfoto 2026-01-24 um 16.23.37",
-      "logo": "../../assets/uploads/sponsoren/Bildschirmfoto-2026-01-24-um-16.23.37.png"
-    },
-    {
-      "name": "Bildschirmfoto 2026-01-24 um 16.53.13",
-      "logo": "../../assets/uploads/sponsoren/Bildschirmfoto-2026-01-24-um-16.53.13.png"
-    },
-    {
-      "name": "Bildschirmfoto 2026-02-01 um 11.33.16",
-      "logo": "../../assets/uploads/sponsoren/Bildschirmfoto-2026-02-01-um-11.33.16.png"
-    },
-    {
-      "name": "Bildschirmfoto 2026-02-01 um 11.32.49",
-      "logo": "../../assets/uploads/sponsoren/Bildschirmfoto-2026-02-01-um-11.32.49.png"
-    },
-    {
-      "name": "",
-      "logo": "../../assets/uploads/sponsoren/images-2.png"
+      "name": "Dörig + Dörig AG",
+      "logo": "../../assets/uploads/sponsoren/doerig-und-doerig.png",
+      "url": "https://www.doerig-doerig.ch"
     }
   ]
 }

@@ -69,6 +69,104 @@
         "hinweis": "Dernière"
       }
     ],
+    "besetzung": [
+      {
+        "rolle": "Anton Böckelmann",
+        "beschreibung": "Zivilschutzraumchef",
+        "name": "Armin Stampa",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/armin-stampa.jpg"
+      },
+      {
+        "rolle": "Paul Gerster",
+        "beschreibung": "Zivildienstschützler",
+        "name": "Patrik Schibli",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/patrik-schibli.jpg"
+      },
+      {
+        "rolle": "Frank Düringer-Rossier",
+        "beschreibung": "Stadtpräsident",
+        "name": "Alfons Müller",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/alfons-muller.jpg"
+      },
+      {
+        "rolle": "Dorothea Düringer-Rossier",
+        "beschreibung": "Gattin, ehemalige Modeschneiderin",
+        "name": "Katharina Altenburger",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/katharina-altenburger.jpg"
+      },
+      {
+        "rolle": "Franziska Bolleter",
+        "beschreibung": "Journalistin",
+        "name": "Silja Altenburger",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/silja-altenburger.jpg"
+      },
+      {
+        "rolle": "Miriam Näf",
+        "beschreibung": "Junge Frau",
+        "name": "Kim Gmür",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/kim-gmur.jpg"
+      },
+      {
+        "rolle": "Ralph Mosimaa",
+        "beschreibung": "Junger Mann",
+        "name": "Marcel Meier",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/marcel-meier.jpg"
+      },
+      {
+        "rolle": "Mary von Matt",
+        "beschreibung": "Rentnerin",
+        "name": "Silvia Zwinggi",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/silvia-zwinggi.jpg"
+      },
+      {
+        "rolle": "Jessica Dupont",
+        "beschreibung": "Servicekraft, angehende Wirtin",
+        "name": "Moni Spühler",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/moni-spuhler.jpg"
+      },
+      {
+        "rolle": "Werner Walter",
+        "beschreibung": "Moderator",
+        "name": "Waschi Schibli",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/waschi-schibli.jpg"
+      },
+      {
+        "rolle": "Melinda Monitor",
+        "beschreibung": "Anchorwoman",
+        "name": "Nicole Antener",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/nicole-antener.jpg"
+      }
+    ],
+    "team": [
+      {
+        "funktion": "Regie & Co-Regie",
+        "namen": "Gabi Keller\nSusanne Kriesi",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/gaby-keller-susanne-kriesi.jpg"
+      },
+      {
+        "funktion": "Bühnenbau",
+        "namen": "Eugen Kramer",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/eugen-kramer.jpg"
+      },
+      {
+        "funktion": "Maske",
+        "namen": "Claudia Rieser & Team",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/claudia-rieser.jpg"
+      },
+      {
+        "funktion": "Theaterbeiz",
+        "namen": "Mona Mühlemann & Team",
+        "foto": "../../assets/uploads/stuecke/2027-sicher-isch-sicher/ensemble/mona-muhlemann.jpg"
+      },
+      {
+        "funktion": "Technik",
+        "namen": "Marc Antener\nJonas Stampa"
+      },
+      {
+        "funktion": "Film",
+        "namen": "Mathias Mösinger"
+      }
+    ],
     "reservation": {
       "ab": "2027-02-16T18:00",
       "eventfrog": "",
