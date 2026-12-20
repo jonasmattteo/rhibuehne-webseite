@@ -113,7 +113,7 @@ const jahr = r.spiel[0]?.datum.toLocaleDateString('de-CH', { timeZone: 'Europe/Z
 </script>
 
 <style>
-  .tickets { display: grid; gap: clamp(28px, 4vw, 44px); }
+  .tickets { display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 4vw, 44px); }
   .status { background: var(--paper-2); border-radius: var(--radius); padding: clamp(24px, 4vw, 44px); }
   .status--accent { background: var(--white); border-top: 6px solid var(--yellow); box-shadow: var(--shadow); }
   .status h2 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); margin: 0.35em 0 0.5em; max-width: 26ch; }
@@ -122,9 +122,10 @@ const jahr = r.spiel[0]?.datum.toLocaleDateString('de-CH', { timeZone: 'Europe/Z
   .countdown__label { margin-top: 1.4rem !important; font-weight: 600; color: var(--muted); font-size: 0.92rem; }
   .countdown { display: flex; gap: 12px; margin-top: 0.6rem; }
   .countdown[hidden] { display: none; }
-  .countdown div { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; min-width: 88px; display: grid; }
-  .countdown strong { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1; color: var(--ink); font-variant-numeric: tabular-nums; }
-  .countdown span { font-size: 0.85rem; color: var(--muted); }
+  .countdown div { background: var(--ink); color: var(--paper); border-radius: var(--radius); padding: 14px 20px; min-width: 92px; display: grid; gap: 4px; }
+  @media (max-width: 480px) { .countdown { gap: 8px; } .countdown div { flex: 1; min-width: 0; padding: 12px 14px; } }
+  .countdown strong { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 2.6rem); line-height: 1; color: var(--yellow); font-variant-numeric: tabular-nums; }
+  .countdown span { font-size: 0.85rem; }
   .embed { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
   .embed iframe { border: 0; min-height: 70vh; display: block; }
   .hint { font-size: 0.9rem; color: var(--muted); padding: 12px 18px; margin: 0; border-top: 1px solid var(--line); }

@@ -4,18 +4,47 @@ interface Auffuehrung { datum: Date; zeit?: string; hinweis?: string }
 interface Props { auffuehrungen: Auffuehrung[] }
 const { auffuehrungen } = Astro.props;
 const tz = { timeZone: 'Europe/Zurich' } as const;
-const zellen = (a: Auffuehrung) => [
-  a.datum.toLocaleDateString('de-CH', { ...tz, weekday: 'long' }),
-  a.datum.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long' }),
-  a.hinweis || 'Aufführung',
-  a.zeit ? `${a.zeit} Uhr` : '',
-];
-const [erste, ...rest] = auffuehrungen;
+const zeile = (a: Auffuehrung) => ({
+  tag: a.datum.toLocaleDateString('de-CH', { ...tz, weekday: 'long' }),
+  tagKurz: a.datum.toLocaleDateString('de-CH', { ...tz, weekday: 'short' }).replace('.', ''),
+  datum: a.datum.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long' }),
+  art: a.hinweis || 'Aufführung',
+  zeit: a.zeit ?? '',
+});
+const [erste, ...rest] = auffuehrungen.map(zeile);
 ---
 
 {erste && (
-  <table>
-    <thead><tr>{zellen(erste).map((c) => <th>{c}</th>)}</tr></thead>
-    <tbody>{rest.map((a) => <tr>{zellen(a).map((c) => <td>{c}</td>)}</tr>)}</tbody>
+  <table class="spielplan">
+    <thead>
+      <tr>
+        <th><span class="lang">{erste.tag}</span><span class="kurz">{erste.tagKurz}</span></th>
+        <th class="nw">{erste.datum}</th>
+        <th>{erste.art}</th>
+        <th class="nw">{erste.zeit}{erste.zeit && <span class="lang"> Uhr</span>}</th>
+      </tr>
+    </thead>
+    <tbody>
+      {rest.map((z) => (
+        <tr>
+          <td><span class="lang">{z.tag}</span><span class="kurz">{z.tagKurz}</span></td>
+          <td class="nw">{z.datum}</td>
+          <td>{z.art}</td>
+          <td class="nw">{z.zeit}{z.zeit && <span class="lang"> Uhr</span>}</td>
+        </tr>
+      ))}
+    </tbody>
   </table>
 )}
+
+<style>
+  /* Auf schmalen Bildschirmen kompakt, damit nichts seitlich herausragt */
+  .kurz { display: none; }
+  .nw { white-space: nowrap; }
+  @media (max-width: 640px) {
+    table.spielplan { display: table; font-size: 0.88rem; }
+    .spielplan th, .spielplan td { padding: 0.6em 0.55em; hyphens: auto; }
+    .lang { display: none; }
+    .kurz { display: inline; }
+  }
+</style>
