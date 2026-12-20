@@ -23,11 +23,10 @@ const premiereText = premiere?.toLocaleDateString('de-CH', { weekday: 'long', da
 
 const stueck = start.stueck;
 const tz = { timeZone: 'Europe/Zurich' } as const;
-const spieltag = (d: Date) => ({
-  tag: d.toLocaleDateString('de-CH', { ...tz, weekday: 'short' }).replace('.', ''),
-  datum: d.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long' }),
-});
+const wochentag = (d: Date) => d.toLocaleDateString('de-CH', { ...tz, weekday: 'long' });
+const tagMonat = (d: Date) => d.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long' });
 const spiel = stueck?.auffuehrungen ?? [];
+const zeitraumJahr = spiel[0]?.datum.toLocaleDateString('de-CH', { ...tz, year: 'numeric' });
 const zeitraumText = spiel.length
   ? `${spiel[0].datum.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long' })} – ${spiel.at(-1)!.datum.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long', year: 'numeric' })}`
   : undefined;
@@ -87,28 +86,24 @@ const captions = saisonBilder.map((b) => [kurzDatum(b.datum), b.text].filter(Boo
             </div>
           )}
         </div>
-        <div class="stueck__body">
-          <div class="prose">
-            {absaetze(stueck.text).map((p) => <p>{p}</p>)}
-          </div>
+        <div class="prose stueck__body">
+          {absaetze(stueck.text).map((p) => <p>{p}</p>)}
           {spiel.length > 0 && (
-            <aside class="spielplan" id="spielplan" aria-labelledby="spielplan-titel">
-              <h3 id="spielplan-titel">Spieldaten</h3>
-              <ol>
-                {spiel.map((a) => {
-                  const t = spieltag(a.datum);
-                  return (
-                    <li class={a.hinweis ? 'is-special' : undefined}>
-                      <span class="spielplan__tag">{t.tag}</span>
-                      <span class="spielplan__datum">{t.datum}</span>
-                      <span class="spielplan__zeit">{a.zeit}</span>
-                      {a.hinweis && <span class="spielplan__hinweis">{a.hinweis}</span>}
-                    </li>
-                  );
+            <>
+              <h2 id="spielplan">Aufführungsdaten {zeitraumJahr && `Saison ${zeitraumJahr}`}</h2>
+              <table>
+                {[spiel.slice(0, 1), spiel.slice(1)].map((rows, gi) => {
+                  const Row = (a: (typeof spiel)[number]) => {
+                    const cells = [wochentag(a.datum), tagMonat(a.datum), a.hinweis || 'Aufführung', a.zeit && `${a.zeit} Uhr`];
+                    return gi === 0
+                      ? <tr>{cells.map((c) => <th>{c}</th>)}</tr>
+                      : <tr>{cells.map((c) => <td>{c}</td>)}</tr>;
+                  };
+                  return gi === 0 ? <thead>{rows.map(Row)}</thead> : <tbody>{rows.map(Row)}</tbody>;
                 })}
-              </ol>
-              <a class="btn btn--yellow" href={url('/tickets')}>Tickets reservieren</a>
-            </aside>
+              </table>
+              <p><a class="btn btn--yellow" href={url('/tickets')}>Tickets reservieren</a></p>
+            </>
           )}
         </div>
       </div>
@@ -238,20 +233,10 @@ const captions = saisonBilder.map((b) => [kurzDatum(b.datum), b.text].filter(Boo
   .stueck__untertitel { font-family: var(--font-display); font-size: clamp(1.15rem, 2vw, 1.4rem); margin: 1em 0 0.4em; }
   .stueck__regie { color: var(--muted); margin: 0; }
   .stueck__media :global(img) { border-radius: var(--radius); box-shadow: var(--shadow); width: 100%; max-height: 520px; object-fit: cover; }
-  .stueck__body { display: grid; grid-template-columns: minmax(0, 3fr) minmax(280px, 2fr); gap: clamp(24px, 5vw, 64px); align-items: start; }
-  .spielplan { background: var(--ink); color: var(--paper); border-radius: var(--radius); padding: clamp(20px, 3vw, 28px); position: sticky; top: 96px; }
-  .spielplan h3 { color: var(--yellow); margin: 0 0 0.6em; }
-  .spielplan ol { list-style: none; margin: 0 0 1.2rem; padding: 0; }
-  .spielplan li { display: grid; grid-template-columns: 2.6ch 1fr auto; gap: 4px 12px; align-items: baseline; padding: 8px 0; border-bottom: 1px solid rgb(255 255 255 / 0.12); }
-  .spielplan__tag { color: #a9a395; font-size: 0.85rem; }
-  .spielplan__datum { font-weight: 600; }
-  .spielplan__zeit { font-variant-numeric: tabular-nums; }
-  .spielplan__hinweis { grid-column: 2 / -1; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--yellow); }
-  .spielplan .btn { width: 100%; justify-content: center; }
+  .stueck__body h2 { scroll-margin-top: 90px; }
   @media (max-width: 800px) {
-    .stueck__head, .stueck__body { grid-template-columns: 1fr; }
+    .stueck__head { grid-template-columns: 1fr; }
     .stueck__media { order: -1; }
-    .spielplan { position: static; }
   }
 
   .saison__text { color: var(--muted); margin: 0.6em 0 0; max-width: 56ch; }

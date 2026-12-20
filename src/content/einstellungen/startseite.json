@@ -20,7 +20,7 @@
       {
         "datum": "2027-02-26",
         "zeit": "20:00",
-        "hinweis": "Premiere"
+        "hinweis": "Première"
       },
       {
         "datum": "2027-02-27",
@@ -52,7 +52,8 @@
       },
       {
         "datum": "2027-03-14",
-        "zeit": "14:30"
+        "zeit": "14:30",
+        "hinweis": "Nachmittagsvorstellung"
       },
       {
         "datum": "2027-03-17",
