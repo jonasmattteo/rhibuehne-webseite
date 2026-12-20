@@ -1,0 +1,21 @@
+---
+/** Aufführungsdaten als Tabelle – gleiche Darstellung wie im Archiv (erste Zeile dunkel). */
+interface Auffuehrung { datum: Date; zeit?: string; hinweis?: string }
+interface Props { auffuehrungen: Auffuehrung[] }
+const { auffuehrungen } = Astro.props;
+const tz = { timeZone: 'Europe/Zurich' } as const;
+const zellen = (a: Auffuehrung) => [
+  a.datum.toLocaleDateString('de-CH', { ...tz, weekday: 'long' }),
+  a.datum.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long' }),
+  a.hinweis || 'Aufführung',
+  a.zeit ? `${a.zeit} Uhr` : '',
+];
+const [erste, ...rest] = auffuehrungen;
+---
+
+{erste && (
+  <table>
+    <thead><tr>{zellen(erste).map((c) => <th>{c}</th>)}</tr></thead>
+    <tbody>{rest.map((a) => <tr>{zellen(a).map((c) => <td>{c}</td>)}</tr>)}</tbody>
+  </table>
+)}

@@ -2,6 +2,8 @@
 import Base from '../layouts/Base.astro';
 import StueckCard from '../components/StueckCard.astro';
 import Gallery from '../components/Gallery.astro';
+import TicketButton from '../components/TicketButton.astro';
+import SpielplanTabelle from '../components/SpielplanTabelle.astro';
 import { Image, getImage } from 'astro:assets';
 import wasser from '../assets/brand/wasser.jpg';
 import { getEinstellung, getStuecke, url } from '../lib/utils';
@@ -23,8 +25,6 @@ const premiereText = premiere?.toLocaleDateString('de-CH', { weekday: 'long', da
 
 const stueck = start.stueck;
 const tz = { timeZone: 'Europe/Zurich' } as const;
-const wochentag = (d: Date) => d.toLocaleDateString('de-CH', { ...tz, weekday: 'long' });
-const tagMonat = (d: Date) => d.toLocaleDateString('de-CH', { ...tz, day: 'numeric', month: 'long' });
 const spiel = stueck?.auffuehrungen ?? [];
 const zeitraumJahr = spiel[0]?.datum.toLocaleDateString('de-CH', { ...tz, year: 'numeric' });
 const zeitraumText = spiel.length
@@ -55,7 +55,7 @@ const captions = saisonBilder.map((b) => [kurzDatum(b.datum), b.text].filter(Boo
         {absaetze(start.aktuell.text).map((p) => <p>{p}</p>)}
       </div>
       <div class="hero__actions">
-        <a class="btn btn--yellow" href={url('/tickets')}>Tickets & Reservation</a>
+        <TicketButton label="Tickets & Reservation" light />
         {stueck
           ? <a class="btn btn--ghost-light" href="#spielplan">Spieldaten</a>
           : neuestes && <a class="btn btn--ghost-light" href={url(`/archiv/${neuestes.id}/`)}>Zuletzt gespielt: {neuestes.data.titel}</a>}
@@ -91,18 +91,8 @@ const captions = saisonBilder.map((b) => [kurzDatum(b.datum), b.text].filter(Boo
           {spiel.length > 0 && (
             <>
               <h2 id="spielplan">Aufführungsdaten {zeitraumJahr && `Saison ${zeitraumJahr}`}</h2>
-              <table>
-                {[spiel.slice(0, 1), spiel.slice(1)].map((rows, gi) => {
-                  const Row = (a: (typeof spiel)[number]) => {
-                    const cells = [wochentag(a.datum), tagMonat(a.datum), a.hinweis || 'Aufführung', a.zeit && `${a.zeit} Uhr`];
-                    return gi === 0
-                      ? <tr>{cells.map((c) => <th>{c}</th>)}</tr>
-                      : <tr>{cells.map((c) => <td>{c}</td>)}</tr>;
-                  };
-                  return gi === 0 ? <thead>{rows.map(Row)}</thead> : <tbody>{rows.map(Row)}</tbody>;
-                })}
-              </table>
-              <p><a class="btn btn--yellow" href={url('/tickets')}>Tickets reservieren</a></p>
+              <SpielplanTabelle auffuehrungen={spiel} />
+              <p class="stueck__tickets"><TicketButton /></p>
             </>
           )}
         </div>

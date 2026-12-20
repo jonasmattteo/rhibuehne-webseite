@@ -89,6 +89,14 @@ const startseite = defineCollection({
               }),
             )
             .default([]),
+          reservation: z
+            .object({
+              ab: z.string().optional(),
+              eventfrog: z.string().optional(),
+              ausverkauft: z.boolean().default(false),
+              hinweis: z.string().optional(),
+            })
+            .optional(),
         })
         .optional(),
       saison: z

@@ -68,7 +68,13 @@
         "zeit": "20:00",
         "hinweis": "Dernière"
       }
-    ]
+    ],
+    "reservation": {
+      "ab": "",
+      "eventfrog": "",
+      "ausverkauft": false,
+      "hinweis": ""
+    }
   },
   "saison": {
     "titel": "Hinter den Kulissen",

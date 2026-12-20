@@ -5,15 +5,15 @@ bereich: kontakt
 
 ## **Postanschrift Verein:**
 
-Rhibühne Eglisau
-Herr Patrik Schibli
-Chüegass 6a
+Rhibühne Eglisau\
+Herr Patrik Schibli\
+Chüegass 6a\
 8193 Eglisau
 
 ## **Anfahrtsadresse Theater:**
 
-Schulhaus Steinboden
-Rhihaldenstrasse 72
+Schulhaus Steinboden\
+Rhihaldenstrasse 72\
 8193 Eglisau
 
 ## **Für Fragen zum Verein:**

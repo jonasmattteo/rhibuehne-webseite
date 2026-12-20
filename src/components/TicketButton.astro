@@ -1,0 +1,29 @@
+---
+/**
+ * Ticket-Knopf, der sich nach dem Reservationsstatus richtet:
+ * vorher → „Reservation ab …“, offen → „Tickets reservieren“, ausverkauft → „Ausverkauft“, vorbei → nichts.
+ */
+import { getReservation } from '../lib/reservation';
+import { url } from '../lib/utils';
+
+interface Props {
+  label?: string;
+  /** Stil für dunkle Hintergründe (Titelbild) */
+  light?: boolean;
+  class?: string;
+}
+const { label = 'Tickets reservieren', light = false, class: extra } = Astro.props;
+const r = await getReservation();
+const ghost = light ? 'btn--ghost-light' : 'btn--ghost';
+const href = url('/tickets');
+---
+
+{r.stueck && (
+  <>
+    <a data-ticket-show="offen" class:list={['btn btn--yellow', extra]} href={href}>{label}</a>
+    <a data-ticket-show="vorher" class:list={['btn', ghost, extra]} href={href}>
+      {r.abKurz ? `Reservation ab ${r.abKurz}` : 'Reservation öffnet bald'}
+    </a>
+    <a data-ticket-show="ausverkauft" class:list={['btn', ghost, extra]} href={href}>Ausverkauft</a>
+  </>
+)}

@@ -119,11 +119,6 @@ collections:
           - { label: Kontakt, value: kontakt }
       - { label: Kurzbeschreibung, name: beschreibung, widget: text, required: false }
       - { label: Bild, name: bild, widget: image, required: false }
-      - label: Eventfrog-Link (nur Tickets)
-        name: eventfrog
-        widget: string
-        required: false
-        hint: Embed-Link von Eventfrog, z. B. https://embed.eventfrog.ch/de/p/gruppen/…
       - label: Bildergalerie
         name: galerie
         widget: list
@@ -205,6 +200,16 @@ collections:
                   - { label: Datum, name: datum, widget: datetime, time_format: false, date_format: DD.MM.YYYY, format: YYYY-MM-DD }
                   - { label: Uhrzeit, name: zeit, widget: string, default: '20:00' }
                   - { label: Hinweis, name: hinweis, widget: string, required: false, hint: 'z. B. Premiere, Dernière' }
+              - label: Reservation
+                name: reservation
+                widget: object
+                required: false
+                hint: Die Webseite schaltet zur eingestellten Zeit automatisch auf „Reservation offen“ um und nach der Dernière auf „Saison vorbei“.
+                fields:
+                  - { label: Reservation öffnet am, name: ab, widget: datetime, required: false, date_format: DD.MM.YYYY, time_format: HH:mm, format: 'YYYY-MM-DDTHH:mm', picker_utc: false, hint: Schweizer Zeit. Leer lassen, wenn das Datum noch nicht feststeht. }
+                  - { label: Eventfrog-Link (Einbettung), name: eventfrog, widget: string, required: false, hint: 'Link zum Eventfrog-Widget, z. B. https://embed.eventfrog.ch/de/p/gruppen/…' }
+                  - { label: Ausverkauft, name: ausverkauft, widget: boolean, default: false }
+                  - { label: Hinweis bei ausverkauft, name: hinweis, widget: text, required: false, hint: 'z. B. „Für die Warteliste schreib uns an tickets@rhibuehne.ch“' }
           - label: Saison – Bilder hinter den Kulissen (schwarzweiss)
             name: saison
             widget: object

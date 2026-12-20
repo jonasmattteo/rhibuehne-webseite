@@ -1,0 +1,118 @@
+---
+import Page from '../layouts/Page.astro';
+import SpielplanTabelle from '../components/SpielplanTabelle.astro';
+import { getEntry, render } from 'astro:content';
+import { getReservation } from '../lib/reservation';
+import { url } from '../lib/utils';
+
+const seite = await getEntry('seiten', 'tickets');
+if (!seite) throw new Error('src/content/seiten/tickets.md fehlt');
+const { Content } = await render(seite);
+const r = await getReservation();
+const titel = r.stueck?.titel;
+const jahr = r.spiel[0]?.datum.toLocaleDateString('de-CH', { timeZone: 'Europe/Zurich', year: 'numeric' });
+---
+
+<Page title={seite.data.titel} kicker="Theater" lead={titel ? `«${titel}» – Saison ${jahr}` : seite.data.beschreibung}>
+  <div class="tickets">
+    {r.stueck && (
+      <>
+        <section data-ticket-show="vorher" class="status status--dark">
+          <span class="kicker">Reservation</span>
+          {r.ab ? (
+            <>
+              <h2>Die Reservation öffnet am {r.abText}</h2>
+              <div class="countdown" data-countdown={r.ab.getTime()} aria-live="polite" hidden>
+                <div><strong data-cd="t">–</strong><span>Tage</span></div>
+                <div><strong data-cd="h">–</strong><span>Std.</span></div>
+                <div><strong data-cd="m">–</strong><span>Min.</span></div>
+              </div>
+              <div class="status__actions">
+                <a class="btn btn--yellow" href={url('/reservation.ics')} download="rhibuehne-reservation.ics">Erinnerung in den Kalender</a>
+              </div>
+            </>
+          ) : (
+            <>
+              <h2>Die Reservation ist noch nicht offen.</h2>
+              <p>Das Datum, ab dem du Plätze reservieren kannst, geben wir hier bald bekannt.</p>
+            </>
+          )}
+        </section>
+
+        <section data-ticket-show="offen" class="embed">
+          {r.eventfrog && (
+            <>
+              <iframe data-src={r.eventfrog} title="Ticket-Reservation über Eventfrog" width="100%" height="900"></iframe>
+              <p class="hint">Die Reservation läuft über <a href={r.eventfrog} target="_blank" rel="noopener">Eventfrog</a>. Falls das Formular nicht angezeigt wird, öffne den Link direkt.</p>
+            </>
+          )}
+        </section>
+
+        <section data-ticket-show="ausverkauft" class="status status--dark">
+          <span class="kicker">Reservation</span>
+          <h2>Alle Vorstellungen sind ausverkauft.</h2>
+          <p>{r.hinweis ?? 'Vielen Dank für das grosse Interesse! Ob kurzfristig noch Plätze frei werden, erfährst du per E-Mail an tickets@rhibuehne.ch.'}</p>
+        </section>
+
+        <section data-ticket-show="vorher offen ausverkauft" class="prose">
+          <h2>Aufführungsdaten Saison {jahr}</h2>
+          <SpielplanTabelle auffuehrungen={r.spiel} />
+        </section>
+      </>
+    )}
+
+    <section data-ticket-show="vorbei" class="status">
+      <span class="kicker">Saison beendet</span>
+      <h2>Danke fürs Kommen – bis zur nächsten Saison!</h2>
+      <p>Sobald unser nächstes Stück feststeht, findest du hier die Spieldaten und die Reservation.</p>
+      <div class="status__actions">
+        <a class="btn" href={url('/archiv')}>Zum Archiv</a>
+        <a class="btn btn--ghost" href={url('/')}>Zur Startseite</a>
+      </div>
+    </section>
+
+    <div class="prose"><Content /></div>
+  </div>
+</Page>
+
+<script>
+  // Eventfrog nur laden, wenn die Reservation offen ist
+  const frame = document.querySelector<HTMLIFrameElement>('iframe[data-src]');
+  if (frame && document.documentElement.dataset.ticket === 'offen') frame.src = frame.dataset.src!;
+
+  // Countdown bis zur Öffnung – bei 0 neu laden, dann erscheint das Formular
+  const cd = document.querySelector<HTMLElement>('[data-countdown]');
+  if (cd && document.documentElement.dataset.ticket === 'vorher') {
+    const ziel = Number(cd.dataset.countdown);
+    const set = (k: string, v: number) => (cd.querySelector(`[data-cd="${k}"]`)!.textContent = String(v));
+    const tick = () => {
+      const rest = ziel - Date.now();
+      if (rest <= 0) return location.reload();
+      set('t', Math.floor(rest / 86_400_000));
+      set('h', Math.floor((rest / 3_600_000) % 24));
+      set('m', Math.floor((rest / 60_000) % 60));
+    };
+    tick();
+    cd.hidden = false;
+    setInterval(tick, 30_000);
+  }
+</script>
+
+<style>
+  .tickets { display: grid; gap: clamp(28px, 4vw, 44px); }
+  .status { background: var(--paper-2); border-radius: var(--radius); padding: clamp(24px, 4vw, 44px); }
+  .status--dark { background: var(--ink); color: #d9d4c7; }
+  .status--dark h2 { color: var(--white); }
+  .status h2 { font-size: clamp(1.6rem, 3.4vw, 2.4rem); margin: 0.35em 0 0.5em; max-width: 26ch; }
+  .status p { max-width: 60ch; margin: 0; }
+  .status__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 1.4rem; }
+  .countdown { display: flex; gap: 12px; margin-top: 1.2rem; }
+  .countdown[hidden] { display: none; }
+  .countdown div { background: rgb(255 255 255 / 0.06); border-radius: 12px; padding: 12px 18px; min-width: 88px; display: grid; }
+  .countdown strong { font-family: var(--font-display); font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1; color: var(--yellow); font-variant-numeric: tabular-nums; }
+  .countdown span { font-size: 0.85rem; }
+  .embed { background: var(--white); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; }
+  .embed iframe { border: 0; min-height: 70vh; display: block; }
+  .hint { font-size: 0.9rem; color: var(--muted); padding: 12px 18px; margin: 0; border-top: 1px solid var(--line); }
+  .prose :global(h2) { font-size: 1.5rem; }
+</style>

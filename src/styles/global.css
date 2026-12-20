@@ -154,3 +154,9 @@ a.card:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgb(20 19 17 /
   display: inline-block; font-family: var(--font-display); font-weight: 700; font-size: 0.95rem;
   background: var(--yellow); color: var(--ink); padding: 0.2em 0.65em; border-radius: 6px;
 }
+
+/* Reservationsstatus: Elemente mit data-ticket-show="offen …" nur im passenden Status zeigen */
+html[data-ticket='vorher'] [data-ticket-show]:not([data-ticket-show~='vorher']),
+html[data-ticket='offen'] [data-ticket-show]:not([data-ticket-show~='offen']),
+html[data-ticket='ausverkauft'] [data-ticket-show]:not([data-ticket-show~='ausverkauft']),
+html[data-ticket='vorbei'] [data-ticket-show]:not([data-ticket-show~='vorbei']) { display: none !important; }
